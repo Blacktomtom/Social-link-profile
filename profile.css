@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Outfit:wght@100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --Green: hsl(75, 94%, 57%);
+  --White: hsl(0, 0%, 100%);
+  --Grey-700: hsl(0, 0%, 20%);
+  --Grey-800: hsl(0, 0%, 12%);
+  --Grey-900: hsl(0, 0%, 8%);
+}
+body {
+  background-color: var(--Grey-900);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  font-family: "Inter", sans-serif;
+  font-weight: 600;
+}
+.wrapper {
+  margin-top: 10rem;
+  margin-bottom: 1rem;
+}
+.profile-card {
+  width: 26rem;
+  height: auto;
+  border: 1px solid var(--Grey-800);
+  border-radius: 20px;
+  padding: 2.5em;
+  background-color: var(--Grey-800);
+  color: var(--White);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.top-card {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+.top-card img {
+  width: 5.3em;
+  height: auto;
+  border-radius: 50px;
+  display: flex;
+  align-self: center;
+  margin-bottom: 1.6rem;
+}
+.profile-name {
+  font-weight: 600;
+  font-size: 2em;
+  margin-bottom: 0.3em;
+}
+.top-card span {
+  font-weight: 700;
+  color: var(--Green);
+  margin-bottom: 1.9em;
+}
+.top-card p {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  width: 21em;
+}
+.container button {
+  border-radius: 6px;
+  background-color: var(--Grey-700);
+  color: var(--White);
+  width: 100%;
+  border: none;
+  padding: 1rem;
+  font-weight: 600;
+}
+.bottom-card {
+  color: var(--White);
+}
